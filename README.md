@@ -1,0 +1,3 @@
+The Spyder Bot is a spider-shaped robotic system controlled by a microcontroller such as Arduino or ESP32. It uses multiple servo motors to move its legs and mimic spider walking motion. The robot can be controlled wirelessly using Bluetooth or Wi-Fi and can include sensors or cameras for surveillance and obstacle detection.
+The main objective of the project is to learn robotic movement, servo motor control, and wireless communication. The microcontroller sends PWM signals to servo motors, enabling coordinated leg movement for forward, backward, and turning motions.
+Spyder Bots are useful in surveillance, rescue operations, and inspection of dangerous areas. This project enhances knowledge in robotics, embedded systems, and automation.
